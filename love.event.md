@@ -10,4 +10,4 @@ Note that this does need to be called for the system to think the game is still 
 `love.event.pump()`
 
 # love.event.poll
-Iterator for messages in the event queue. Resets after [`love.event.pump`](#loveventpump) is called.
+Iterator for messages in the event queue. Resets after [`love.event.pump`](#loveeventpump) is called.
