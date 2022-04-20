@@ -37,7 +37,7 @@ Used to draw on the screen every frame.
 `love.draw()`
 
 ## love.homepressed
-Triggered when the HOME button is pressed. This game will quit after this function runs unless the function returns an aborted status.
+Triggered when the HOME button is pressed. The game will quit after this function runs unless the function returns an aborted status.
 
 abort = love.homepressed()
 * `boolean abort`
